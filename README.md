@@ -24,6 +24,8 @@
 20. https://github.com/qdrant/qdrant/pull/9908
 21. https://github.com/qdrant/qdrant/pull/10592
 22. https://github.com/qdrant/qdrant/pull/10915
+23. https://github.com/qdrant/qdrant/pull/12083
+24. https://github.com/qdrant/qdrant/pull/12126
 # 🟢 Stack Overflow
 1. https://stackoverflow.com/questions/43621322/cups-state-change-subscription/79436325#79436325
 
